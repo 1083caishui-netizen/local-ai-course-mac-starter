@@ -32,14 +32,32 @@ This starter kit is written for non-programmers:
 - `docs/lm-studio-starter.md`: beginner-oriented LM Studio notes
 - `docs/model-size-guide.md`: simple model size and memory explanation
 - `docs/troubleshooting.md`: common beginner problems and fixes
+- `docs/faq.md`: frequently asked beginner questions
+- `docs/release-notes.md`: public release notes and maintenance history
+- `docs/security-notes.md`: safety notes for scripts and documentation
 - `scripts/check_macos_basics.sh`: optional local Mac environment check
 - `templates/issue-template.md`: issue template for collecting real beginner problems
+
+## Quick start
+
+1. Read `docs/mac-readiness-checklist.md`.
+2. Read `docs/lm-studio-starter.md`.
+3. Use `docs/model-size-guide.md` to choose a small first model.
+4. If something fails, check `docs/troubleshooting.md` and `docs/faq.md`.
+
+Optional local check:
+
+```bash
+./scripts/check_macos_basics.sh
+```
 
 ## Project status
 
 This project is actively maintained as a public starter resource. It is designed to be small, reviewable, and safe to share publicly.
 
 The maintainer updates this repository as tool versions and beginner problems change.
+
+Current public milestone: `v0.1.0`.
 
 ## Maintainer
 
