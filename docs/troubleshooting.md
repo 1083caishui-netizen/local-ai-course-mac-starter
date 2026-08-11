@@ -52,3 +52,14 @@ Try:
 Model files may be stored separately from the app.
 
 Check the app's model management page before uninstalling, and remove model files there when possible.
+
+## I confused an organization ID with an API key
+
+Some forms ask for an organization ID. That is not the same as an API key.
+
+Simple difference:
+
+- organization ID: usually starts with `org-`
+- API key: usually starts with `sk-`
+
+Do not paste API keys into public issues, screenshots, documents, or forms that ask only for an organization ID.

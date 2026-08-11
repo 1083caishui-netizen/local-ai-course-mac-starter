@@ -44,3 +44,7 @@ Running a downloaded local model usually does not charge per message, but you st
 ## Can a local model replace ChatGPT?
 
 Not completely for most beginners. Local models are useful for privacy-sensitive drafts, offline experiments, and learning. Cloud models may still be better for web-connected tasks, stronger reasoning, and larger workflows.
+
+## Should I share my API key when asking for help?
+
+No. Never share API keys, access tokens, passwords, or private recovery codes in screenshots, issues, or public repositories.
