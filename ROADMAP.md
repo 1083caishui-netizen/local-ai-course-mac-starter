@@ -4,7 +4,7 @@
 
 - Add screenshots from real app interfaces.
 - Add a beginner issue collection workflow.
-- Add a simple model selection table for 8 GB, 16 GB, and 24 GB Macs.
+- Add a simple model selection table for common Mac memory sizes. (Added to `docs/model-size-guide.md`.)
 - Track version-sensitive LM Studio interface changes.
 - Add a short uninstall and disk cleanup note.
 
