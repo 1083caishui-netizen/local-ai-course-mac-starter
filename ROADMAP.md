@@ -6,7 +6,7 @@
 - Add a beginner issue collection workflow.
 - Add a simple model selection table for 8 GB, 16 GB, and 24 GB Macs.
 - Track version-sensitive LM Studio interface changes.
-- Add a short uninstall and disk cleanup note.
+- Add a short uninstall and disk cleanup note. (Added to `docs/uninstall-and-storage.md`.)
 
 ## Scope boundaries
 

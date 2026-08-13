@@ -32,6 +32,7 @@ This starter kit is written for non-programmers:
 - `docs/lm-studio-starter.md`: beginner-oriented LM Studio notes
 - `docs/model-size-guide.md`: simple model size and memory explanation
 - `docs/troubleshooting.md`: common beginner problems and fixes
+- `docs/uninstall-and-storage.md`: cautious app removal and model-storage guidance
 - `docs/faq.md`: frequently asked beginner questions
 - `docs/release-notes.md`: public release notes and maintenance history
 - `docs/security-notes.md`: safety notes for scripts and documentation
