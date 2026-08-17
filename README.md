@@ -36,7 +36,8 @@ This starter kit is written for non-programmers:
 - `docs/release-notes.md`: public release notes and maintenance history
 - `docs/security-notes.md`: safety notes for scripts and documentation
 - `scripts/check_macos_basics.sh`: optional local Mac environment check
-- `templates/issue-template.md`: issue template for collecting real beginner problems
+- `.github/ISSUE_TEMPLATE/beginner-problem.yml`: guided public issue form with a privacy check
+- `templates/issue-template.md`: plain-text fallback for collecting beginner problems
 
 ## Quick start
 
