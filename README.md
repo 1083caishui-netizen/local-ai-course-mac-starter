@@ -51,6 +51,8 @@ Optional local check:
 ./scripts/check_macos_basics.sh
 ```
 
+Repository maintenance checks validate shell syntax and relative Markdown links. They do not run the Mac hardware script, download models, or use repository secrets.
+
 ## Project status
 
 This project is actively maintained as a public starter resource. It is designed to be small, reviewable, and safe to share publicly.
