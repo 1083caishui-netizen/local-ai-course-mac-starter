@@ -30,6 +30,7 @@ This starter kit is written for non-programmers:
 
 - `docs/mac-readiness-checklist.md`: pre-install checklist for Mac users
 - `docs/lm-studio-starter.md`: beginner-oriented LM Studio notes
+- `docs/model-download-checklist.md`: practical checks before the first large model download
 - `docs/model-size-guide.md`: simple model size and memory explanation
 - `docs/troubleshooting.md`: common beginner problems and fixes
 - `docs/faq.md`: frequently asked beginner questions
@@ -43,7 +44,8 @@ This starter kit is written for non-programmers:
 1. Read `docs/mac-readiness-checklist.md`.
 2. Read `docs/lm-studio-starter.md`.
 3. Use `docs/model-size-guide.md` to choose a small first model.
-4. If something fails, check `docs/troubleshooting.md` and `docs/faq.md`.
+4. Read `docs/model-download-checklist.md` before starting a large download.
+5. If something fails, check `docs/troubleshooting.md` and `docs/faq.md`.
 
 Optional local check:
 
