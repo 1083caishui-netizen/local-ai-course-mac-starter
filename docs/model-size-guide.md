@@ -2,6 +2,19 @@
 
 This page explains common model terms for beginners.
 
+## A cautious first-choice table
+
+Use this as a starting point, not a performance promise. The exact result depends on the model family, quantization, context length, available memory, storage speed, and what else is running on the Mac.
+
+| Mac memory | Conservative starting point | What to expect |
+| --- | --- | --- |
+| 8 GB | Very small models, usually around 2B–4B | Keep expectations modest; close other heavy apps and use shorter conversations. |
+| 16 GB | Small models, often around 4B–8B | A practical beginner range for many local experiments. |
+| 24 GB | Small-to-medium models, often around 7B–14B | More room for longer context, but speed still varies by model and settings. |
+| 32 GB or more | More model and context options | Larger models may be possible, but memory size alone does not guarantee a smooth experience. |
+
+Before downloading, check the model's download size and leave free space for macOS and other apps. Start smaller if you are unsure; moving to a larger model later is easier than filling the disk with a model you cannot use comfortably.
+
 ## What does 4B or 8B mean?
 
 The letter B usually means billion parameters.

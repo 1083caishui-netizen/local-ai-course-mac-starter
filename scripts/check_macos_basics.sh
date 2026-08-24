@@ -6,7 +6,10 @@ sw_vers
 
 echo
 echo "Hardware:"
-sysctl -n machdep.cpu.brand_string 2>/dev/null || true
+echo "Architecture: $(uname -m)"
+system_profiler SPHardwareDataType -detailLevel mini 2>/dev/null \
+  | awk -F': ' '/Model Name|Chip|Processor Name|Memory|型号|芯片|内存/ { print }' \
+  || true
 sysctl -n hw.memsize | awk '{ printf "Memory: %.1f GB\n", $1 / 1024 / 1024 / 1024 }'
 
 echo

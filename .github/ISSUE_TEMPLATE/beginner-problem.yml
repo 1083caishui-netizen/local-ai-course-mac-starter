@@ -1,0 +1,70 @@
+name: Beginner problem report
+description: Report a reproducible Mac local AI problem without sharing private data
+title: "[Beginner problem] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve this public starter. Do not include API keys, access tokens, passwords, private local paths, account details, paid-course material, or screenshots that expose personal information.
+
+  - type: dropdown
+    id: task
+    attributes:
+      label: What were you trying to do?
+      options:
+        - Check whether my Mac is ready
+        - Install or open the app
+        - Find or download a model
+        - Load a model
+        - Start a local chat
+        - Remove a model or free disk space
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: observed
+    attributes:
+      label: What did you see?
+      description: Paste the exact non-sensitive error text when possible.
+    validations:
+      required: true
+
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model, chip, and memory
+      placeholder: "Example: Mac mini, Apple M2, 16 GB"
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: macOS version and app version
+      placeholder: "Example: macOS version; app name and version"
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you already tried?
+      description: List only the steps you actually completed.
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Optional redacted screenshot
+      description: Remove account details, private paths, credentials, and paid material before attaching anything.
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed API keys, tokens, passwords, account details, private paths, and other sensitive information.
+          required: true
